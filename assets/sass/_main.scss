@@ -1,0 +1,281 @@
+.text-about {
+  font-size: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.ota {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.baner-main {
+  width: 610px;
+  height: 682px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  position: relative;
+  margin-bottom: 20px;
+  border-radius: 35px;
+  background: linear-gradient(#6f0c0c10, #220606c8),
+    url(../../img/qizaloqe.png) center / cover no-repeat;
+}
+
+.baner-main {
+  p {
+    font-size: 20px;
+    color: white;
+    padding: 0 20px;
+  }
+}
+
+.baner-main {
+  h2 {
+    font-size: 32px;
+    color: white;
+    padding: 5px 20px;
+    line-height: 1.3;
+  }
+}
+
+.card-ota {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.card-ota2 {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.cardd {
+  transition: all 0.2s ease;
+  width: 285px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  &:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.cars-img {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.scids {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 1;
+}
+
+.scids {
+  p {
+    font-size: 9px;
+    padding: 5px 10px;
+    background: #3dcbb1;
+    color: white;
+    border-radius: 50px;
+    font-family: "Outfit", sans-serif;
+  }
+}
+
+.course-info {
+  padding: 10px;
+}
+
+.course-info {
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #333;
+    font-family: "Outfit", sans-serif;
+  }
+}
+
+.course-info {
+  p {
+    color: #3dcbb1;
+    font-size: 14px;
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    font-family: "Outfit", sans-serif;
+    margin-bottom: 0.3rem;
+  }
+}
+
+.card-text {
+  color: #666 !important;
+  font-size: 13px !important;
+  line-height: 1.4;
+  margin-bottom: 8px !important;
+}
+
+.start {
+  color: #ffd130 !important;
+  margin-bottom: 8px !important;
+}
+
+.course-info .price {
+  display: flex;
+  padding-bottom: 10px;
+  align-items: center;
+  margin: 0 !important;
+  gap: 0.5rem;
+}
+
+.course-info .price {
+  h1 {
+    color: #1b1b1be5;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 !important;
+  }
+}
+
+.course-info .price {
+  del {
+    font-weight: 400;
+    font-size: 13.5px;
+    color: #1b1b1b99;
+  }
+}
+
+@media (max-width: 1024px) {
+  .text-about {
+    font-size: 28px;
+    padding: 30px;
+  }
+
+  .baner-main {
+    width: 100%;
+    max-width: 550px;
+    height: 500px;
+  }
+
+  .baner-main h2 {
+    font-size: 28px;
+  }
+
+  .baner-main p {
+    font-size: 18px;
+  }
+
+  .ota {
+    gap: 20px;
+  }
+
+  .card-ota,
+  .card-ota2 {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .text-about {
+    font-size: 24px;
+    padding: 20px 10px;
+  }
+
+  .text-about h2 {
+    text-align: center;
+  }
+
+  .ota {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .baner-main {
+    width: 100%;
+    height: 400px;
+  }
+
+  .baner-main h2 {
+    font-size: 24px;
+    padding: 5px 15px;
+  }
+
+  .baner-main p {
+    font-size: 16px;
+    padding: 0 15px;
+  }
+
+  .card-ota,
+  .card-ota2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .cardd {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-about {
+    font-size: 20px;
+    padding: 15px 10px;
+  }
+
+  .baner-main {
+    height: 350px;
+    border-radius: 20px;
+  }
+
+  .baner-main h2 {
+    font-size: 20px;
+  }
+
+  .baner-main h2 br {
+    display: none;
+  }
+
+  .baner-main p {
+    font-size: 14px;
+  }
+
+  .cardd {
+    max-width: 100%;
+  }
+
+  .cars-img {
+    height: 140px;
+  }
+}

@@ -1,0 +1,81 @@
+.webinar {
+  font-size: 32px;
+  text-align: center;
+  padding: 20px;
+}
+
+.nav {
+  background-color: #ffec8a;
+  width: 100%;
+  padding: 60px 20px;
+}
+
+.nav-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.nav-main {
+  h2 {
+    font-size: 28px;
+    max-width: 800px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+}
+
+.nav-main {
+  button {
+    width: 150px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 20px;
+    border: 2px solid #000;
+    padding: 12px;
+    background-color: #ffec8a;
+    cursor: pointer;
+    transition: 0.3s;
+    &:active {
+      transform: scale(0.9);
+    }
+    &:hover {
+      background-color: #c4b66f;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    padding: 40px 15px;
+  }
+
+  .nav-main h2 {
+    font-size: 22px;
+  }
+
+  .nav-main button {
+    width: 140px;
+    font-size: 16px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    padding: 30px 10px;
+  }
+
+  .nav-main h2 {
+    font-size: 18px;
+  }
+
+  .nav-main button {
+    width: 120px;
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 15px;
+  }
+}

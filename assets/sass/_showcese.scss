@@ -1,0 +1,208 @@
+section {
+  position: relative;
+}
+
+.banner {
+  width: 100%;
+  height: 600px;
+  background-image: url("../../img/boshrasim.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.name-1 {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.name-1 h2 {
+  font-size: 48px;
+  color: white;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.name-1 p {
+  font-size: 24px;
+  color: #f9f9f9e5;
+}
+
+.border-input {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1160px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.border-input h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #1b1b1b;
+  font-weight: 600;
+}
+
+.frome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.inp1 {
+  flex: 1;
+  min-width: 300px;
+  border: none;
+  background-color: #f9f9f9e5;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.inp1::placeholder {
+  color: #999;
+}
+
+.inp2 {
+  width: 200px;
+  border: none;
+  background-color: #f9f9f9e5;
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.inp2::placeholder {
+  color: #999;
+}
+
+.border-input button {
+  width: 150px;
+  background-color: #3dcbb1;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  border: none;
+  padding: 15px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.border-input button:hover {
+  background-color: #35b89f;
+}
+
+.spacer {
+  height: 120px;
+}
+
+@media (max-width: 1024px) {
+  .inp1 {
+    min-width: 250px;
+  }
+
+  .inp2 {
+    width: 180px;
+  }
+
+  .border-input button {
+    width: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    height: 500px;
+  }
+
+  .name-1 h2 {
+    font-size: 36px;
+    padding: 0 20px;
+  }
+
+  .name-1 p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .border-input {
+    bottom: -80px;
+    padding: 25px;
+  }
+
+  .frome {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .inp1,
+  .inp2 {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .border-input button {
+    width: 100%;
+  }
+
+  .spacer {
+    height: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    height: 400px;
+  }
+
+  .name-1 h2 {
+    font-size: 28px;
+  }
+
+  .name-1 p {
+    font-size: 16px;
+  }
+
+  .border-input {
+    width: 95%;
+    padding: 20px;
+    bottom: -100px;
+  }
+
+  .border-input h3 {
+    font-size: 18px;
+  }
+
+  .spacer {
+    height: 160px;
+  }
+}
