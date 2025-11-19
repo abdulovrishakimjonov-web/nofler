@@ -26,10 +26,24 @@
   }
 }
 
-.strelka1 {
-  button {
-    &:hover {
-    background-color: none;
-    }
+.sonlar {
+  transition: 0.5s;
+  &:hover {
+    border: 1px solid #3dcbb1;
   }
+}
+
+.strelka1 {
+  transition: -0.5s;
+  &:hover {
+    border: 1px solid #3dcbb1;
+  }
+}
+
+.strelkam {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
 }

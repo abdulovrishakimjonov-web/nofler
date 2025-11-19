@@ -1,4 +1,6 @@
-function toggleMenu() {
+function toggleMenu(event) {
+  event.stopPropagation();
+  
   const hamburger = document.querySelector(".hamburger");
   const mobileMenu = document.getElementById("mobileMenu");
 

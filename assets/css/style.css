@@ -1302,7 +1302,7 @@ section {
   transition: all 0.2s ease;
   width: 285px;
   background: white;
-  border-radius: 10px;
+  border-radius: 15px;
   overflow: hidden;
 }
 .cardd:hover {
@@ -1976,8 +1976,26 @@ header .btn-secondary {
   pointer-events: auto;
 }
 
-.strelka1 button:hover {
-  background-color: none;
+.sonlar {
+  transition: 0.5s;
+}
+.sonlar:hover {
+  border: 1px solid #3dcbb1;
+}
+
+.strelka1 {
+  transition: -0.5s;
+}
+.strelka1:hover {
+  border: 1px solid #3dcbb1;
+}
+
+.strelkam {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
 }
 
 h1 {
